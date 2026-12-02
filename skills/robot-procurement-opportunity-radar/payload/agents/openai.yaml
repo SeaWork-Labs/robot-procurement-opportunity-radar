@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "机器人招采商机雷达"
+display_name_en: "Robot Procurement Opportunity Radar"
+short_description: "发现机器人线索并按原文核验"
+description: "查询机器人招采公告，区分整机、系统集成及运维；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $robot-procurement-opportunity-radar 查找机器人招采线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天机器人采购公告，先看第1页。"
+  - "查江苏机器人项目，区分整机、系统集成和运维。"
+  - "分析近6个月机器人采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide robot procurement notices from the past 30 days, starting with page one."
+  - "Find robot projects in Jiangsu, distinguishing equipment supply, system integration and maintenance."
+  - "Analyze the regional distribution of robot procurement notices over six months, stating sample limits."
+interface:
+  display_name: "机器人招采商机雷达"
+  short_description: "发现机器人线索并按原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $robot-procurement-opportunity-radar 查找机器人招采线索。"
